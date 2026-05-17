@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>taN@j3 | Arquitecto de Software</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="logo">taN@j3</div>
+      <ul>
+        <li><a href="#proyectos" data-es="Proyectos" data-en="Projects">Proyectos</a></li>
+        <li><a href="#sobre-mi" data-es="Sobre mí" data-en="About me">Sobre mí</a></li>
+        <li><a href="#contacto" data-es="Contacto" data-en="Contact">Contacto</a></li>
+      </ul>
+      <button id="lang-switch" class="lang-btn" title="Switch language">
+        <svg id="flag-en" width="24" height="16" viewBox="0 0 24 16" xmlns="http://www.w3.org/2000/svg" style="border-radius:3px;flex-shrink:0;">
+          <rect width="24" height="16" fill="#B22234"/>
+          <rect y="1.23" width="24" height="1.23" fill="#fff"/>
+          <rect y="2.46" width="24" height="1.23" fill="#B22234"/>
+          <rect y="3.69" width="24" height="1.23" fill="#fff"/>
+          <rect y="4.92" width="24" height="1.23" fill="#B22234"/>
+          <rect y="6.15" width="24" height="1.23" fill="#fff"/>
+          <rect y="7.38" width="24" height="1.23" fill="#B22234"/>
+          <rect y="8.61" width="24" height="1.23" fill="#fff"/>
+          <rect y="9.84" width="24" height="1.23" fill="#B22234"/>
+          <rect y="11.07" width="24" height="1.23" fill="#fff"/>
+          <rect y="12.30" width="24" height="1.23" fill="#B22234"/>
+          <rect y="13.53" width="24" height="1.23" fill="#fff"/>
+          <rect y="14.76" width="24" height="1.23" fill="#B22234"/>
+          <rect width="10" height="8.61" fill="#3C3B6E"/>
+          <circle cx="1.5" cy="1.2" r="0.55" fill="#fff"/><circle cx="3.3" cy="1.2" r="0.55" fill="#fff"/>
+          <circle cx="5.0" cy="1.2" r="0.55" fill="#fff"/><circle cx="6.8" cy="1.2" r="0.55" fill="#fff"/>
+          <circle cx="8.5" cy="1.2" r="0.55" fill="#fff"/><circle cx="2.4" cy="2.6" r="0.55" fill="#fff"/>
+          <circle cx="4.2" cy="2.6" r="0.55" fill="#fff"/><circle cx="5.9" cy="2.6" r="0.55" fill="#fff"/>
+          <circle cx="7.6" cy="2.6" r="0.55" fill="#fff"/><circle cx="1.5" cy="4.0" r="0.55" fill="#fff"/>
+          <circle cx="3.3" cy="4.0" r="0.55" fill="#fff"/><circle cx="5.0" cy="4.0" r="0.55" fill="#fff"/>
+          <circle cx="6.8" cy="4.0" r="0.55" fill="#fff"/><circle cx="8.5" cy="4.0" r="0.55" fill="#fff"/>
+          <circle cx="2.4" cy="5.4" r="0.55" fill="#fff"/><circle cx="4.2" cy="5.4" r="0.55" fill="#fff"/>
+          <circle cx="5.9" cy="5.4" r="0.55" fill="#fff"/><circle cx="7.6" cy="5.4" r="0.55" fill="#fff"/>
+          <circle cx="1.5" cy="6.8" r="0.55" fill="#fff"/><circle cx="3.3" cy="6.8" r="0.55" fill="#fff"/>
+          <circle cx="5.0" cy="6.8" r="0.55" fill="#fff"/><circle cx="6.8" cy="6.8" r="0.55" fill="#fff"/>
+          <circle cx="8.5" cy="6.8" r="0.55" fill="#fff"/>
+        </svg>
+        <svg id="flag-es" width="24" height="16" viewBox="0 0 24 16" xmlns="http://www.w3.org/2000/svg" style="border-radius:3px;flex-shrink:0;display:none;">
+          <rect width="24" height="8" fill="#FCD116"/>
+          <rect y="8" width="24" height="4" fill="#003087"/>
+          <rect y="12" width="24" height="4" fill="#CE1126"/>
+        </svg>
+        <span id="lang-label">EN</span>
+      </button>
+    </nav>
+
+    <main>
+      <section id="inicio" class="hero">
+        <h1>
+          <span data-es="Hola, soy " data-en="Hi, I'm ">Hola, soy </span><span class="accent">Alfred Vásquez</span>
+        </h1>
+        <p class="tagline"
+           data-es="Desarrollador Full-Stack | Spec-Driven Development"
+           data-en="Full-Stack Developer | Spec-Driven Development">
+          Desarrollador Full-Stack | Spec-Driven Development
+        </p>
+        <div class="cta-container">
+          <a href="#proyectos" class="btn-primary" data-es="Ver Proyectos" data-en="View Projects">Ver Proyectos</a>
+          <a href="https://www.linkedin.com/in/alfred-vasquez-developer/" target="_blank" class="btn-secondary">LinkedIn</a>
+        </div>
+      </section>
+
+      <section id="proyectos">
+        <h2 data-es="Proyectos Destacados" data-en="Featured Projects">Proyectos Destacados</h2>
+        <div class="grid-proyectos">
+
+          <article class="proyecto-card">
+            <div class="proyecto-content">
+              <span class="proyecto-categoria"
+                data-es="Impacto Social | Spec-Driven Development"
+                data-en="Social Impact | Spec-Driven Development">
+                Impacto Social | Spec-Driven Development
+              </span>
+              <h3>SignLearn</h3>
+              <p data-es="Plataforma web inclusiva para el aprendizaje de Lengua de Señas Colombiana. Rediseñada desde cero con arquitectura full-stack moderna, aplicando SDD y agentes especializados para garantizar escalabilidad y buenas prácticas de ingeniería."
+                 data-en="Inclusive web platform for Colombian Sign Language learning. Fully redesigned with a modern full-stack architecture, applying SDD and specialized AI agents to ensure scalability and engineering best practices.">
+                Plataforma web inclusiva para el aprendizaje de Lengua de Señas Colombiana. Rediseñada desde cero con arquitectura full-stack moderna, aplicando SDD y agentes especializados para garantizar escalabilidad y buenas prácticas de ingeniería.
+              </p>
+              <div class="tecnologias">
+                <span>Node.js</span><span>MongoDB</span><span>JavaScript</span>
+              </div>
+              <a href="https://signlearn-app.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn-link"
+                 data-es="Ver Aplicación →" data-en="View App →">Ver Aplicación →</a>
+            </div>
+          </article>
+
+          <article class="proyecto-card">
+            <div class="proyecto-content">
+              <span class="proyecto-categoria"
+                data-es="Lógica de Inventario"
+                data-en="Inventory Logic">
+                Lógica de Inventario
+              </span>
+              <h3>Survival Vault</h3>
+              <p data-es="Sistema de gestión crítica con control de vencimientos y persistencia de datos local (LocalStorage)."
+                 data-en="Critical management system with expiration tracking and local data persistence (LocalStorage).">
+                Sistema de gestión crítica con control de vencimientos y persistencia de datos local (LocalStorage).
+              </p>
+              <div class="tecnologias">
+                <span>HTML5</span><span>CSS3</span><span>JS Vanilla</span>
+              </div>
+              <a href="https://github.com/tanaj-dev/survival-vault" target="_blank" rel="noopener noreferrer" class="btn-link"
+                 data-es="Código en GitHub →" data-en="Code on GitHub →">Código en GitHub →</a>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <section id="sobre-mi" class="about-section">
+        <div class="about-container">
+          <div class="about-text">
+            <span class="accent-text"
+              data-es="Mi Trayectoria"
+              data-en="My Journey">Mi Trayectoria</span>
+            <h2 data-es="De la precisión de la orfebrería a la arquitectura del software"
+                data-en="From the precision of goldsmithing to software architecture">
+              De la precisión de la orfebrería a la arquitectura del software
+            </h2>
+            <p data-es="Durante años, perfeccioné el arte de la orfebrería, donde aprendí que la excelencia reside en el detalle y la paciencia. Hoy, traslado esa misma disciplina al desarrollo de software."
+               data-en="For years, I perfected the art of goldsmithing, where I learned that excellence lies in detail and patience. Today, I bring that same discipline to software development.">
+              Durante años, perfeccioné el arte de la orfebrería, donde aprendí que la excelencia reside en el detalle y la paciencia. Hoy, traslado esa misma disciplina al desarrollo de software.
+            </p>
+            <p data-es="Mi camino no ha sido lineal. He superado retos personales y físicos que me enseñaron la habilidad más importante en programación: la persistencia absoluta. No solo escribo código; diseño soluciones lógicas bajo la premisa de que no existen imposibles, solo problemas que aún no han sido desglosados correctamente."
+               data-en="My path has not been linear. I have overcome personal and physical challenges that taught me the most important skill in programming: absolute persistence. I don't just write code — I design logical solutions under the premise that there are no impossibles, only problems that haven't been broken down correctly yet.">
+              Mi camino no ha sido lineal. He superado retos personales y físicos que me enseñaron la habilidad más importante en programación: <strong>la persistencia absoluta</strong>. No solo escribo código; diseño soluciones lógicas bajo la premisa de que no existen imposibles, solo problemas que aún no han sido desglosados correctamente.
+            </p>
+            <p data-es="Culmino mi formación en Análisis y Desarrollo de Software en el SENA mientras lidero el rediseño completo de SignLearn bajo la metodología Spec-Driven Development — donde la especificación técnica guía cada decisión, ejecutada con agentes de IA especializados bajo supervisión técnica activa."
+               data-en="I am completing my Software Analysis and Development degree at SENA while leading the full redesign of SignLearn under Spec-Driven Development methodology — where technical specifications guide every decision, executed with specialized AI agents under active technical oversight.">
+              Culmino mi formación en Análisis y Desarrollo de Software en el SENA mientras lidero el rediseño completo de <strong>SignLearn</strong> bajo la metodología <strong>Spec-Driven Development</strong> — donde la especificación técnica guía cada decisión, ejecutada con agentes de IA especializados bajo supervisión técnica activa.
+            </p>
+          </div>
+          <div class="about-stats">
+            <div class="stat-card">
+              <h3>+15</h3>
+              <p data-es="Años de Disciplina Laboral" data-en="Years of Work Discipline">Años de Disciplina Laboral</p>
+            </div>
+            <div class="stat-card">
+              <h3>2026</h3>
+              <p data-es="Finalización de Tecnología" data-en="Degree Completion">Finalización de Tecnología</p>
+            </div>
+            <div class="stat-card">
+              <h3>100%</h3>
+              <p data-es="Enfoque en Soluciones" data-en="Solution-Focused">Enfoque en Soluciones</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contacto" class="contact-section">
+        <div class="contact-header">
+          <span class="accent-text"
+            data-es="¿Hablamos?"
+            data-en="Let's talk?">¿Hablamos?</span>
+          <h2 data-es="Contacto" data-en="Contact">Contacto</h2>
+          <p data-es="Actualmente busco oportunidades para mi etapa práctica (pasantías). Si buscas a alguien con disciplina y enfoque en soluciones, escríbeme."
+             data-en="I am currently looking for opportunities for my practical stage (internships). If you're looking for someone with discipline and a solution-focused mindset, reach out.">
+            Actualmente busco oportunidades para mi etapa práctica (pasantías). Si buscas a alguien con disciplina y enfoque en soluciones, escríbeme.
+          </p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <div class="info-item">
+              <span class="icon">📍</span>
+              <div>
+                <h4 data-es="Ubicación" data-en="Location">Ubicación</h4>
+                <p>Fusagasuga / Soacha / Bogotá, Colombia</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="icon">✉️</span>
+              <div>
+                <h4>Email</h4>
+                <p>tanajdev@gmail.com</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="icon">🔗</span>
+              <div>
+                <h4 data-es="Redes" data-en="Networks">Redes</h4>
+                <p><a href="https://www.linkedin.com/in/alfred-vasquez-developer/" target="_blank" class="btn-link">LinkedIn</a></p>
+              </div>
+            </div>
+          </div>
+          <form id="my-form" action="https://formspree.io/f/maqqdkjl" method="POST" class="contact-form">
+            <input type="text" name="nombre"
+              data-placeholder-es="Tu Nombre" data-placeholder-en="Your Name"
+              placeholder="Tu Nombre" required />
+            <input type="email" name="email"
+              data-placeholder-es="Tu Correo" data-placeholder-en="Your Email"
+              placeholder="Tu Correo" required />
+            <textarea name="mensaje"
+              data-placeholder-es="¿En qué puedo ayudarte?" data-placeholder-en="How can I help you?"
+              placeholder="¿En qué puedo ayudarte?" rows="5" required></textarea>
+            <button id="submit-btn" type="submit" class="btn-primary"
+              data-es="Enviar Mensaje" data-en="Send Message">Enviar Mensaje</button>
+            <p id="status"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <button id="terminal-toggle" class="terminal-btn">> EJECUTAR CONSOLA_</button>
+
+    <div id="terminal-overlay" class="hidden">
+      <div class="terminal-window">
+        <div class="terminal-header">
+          <span>tanaj@dev: ~</span>
+          <button id="close-terminal">X</button>
+        </div>
+        <div id="terminal-body">
+          <p>> Sistema iniciado. Escribe 'ayuda' para ver comandos disponibles.</p>
+          <div class="terminal-input-line">
+            <span class="prompt">tanaj@dev:~$</span>
+            <input type="text" id="terminal-input" autofocus autocomplete="off" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
